@@ -16,6 +16,10 @@ export default defineConfig({
     node: true,
   },
 
+  options: {
+    typeCheck: true,
+  },
+
   rules: {
     // A doc block is a summary plus `@returns`; these keep the few tags honest without
     // asking for the `@param` list the signature already carries.
