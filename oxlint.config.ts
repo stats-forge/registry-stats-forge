@@ -17,8 +17,7 @@ export default defineConfig({
   },
 
   options: {
-    reportUnusedDisableDirectives: 'error',
-    typeAware: true,
+    typeCheck: true,
   },
 
   rules: {
