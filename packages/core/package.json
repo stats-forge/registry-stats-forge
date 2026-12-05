@@ -61,7 +61,7 @@
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "jsdom": "catalog:default",
     "vitest": "catalog:default"
   },
