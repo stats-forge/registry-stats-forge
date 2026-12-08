@@ -19,5 +19,5 @@ Both registries answer without a token. The cards share their frame, themes and 
 
 ```sh
 pnpm install
-pnpm check-all
+pnpm validate
 ```

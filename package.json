@@ -16,7 +16,7 @@
     "lint:knip": "knip",
     "lint:publish": "pnpm -r --filter \"./packages/*\" run lint:publish",
     "typecheck": "pnpm run build && pnpm -r --filter \"./packages/*\" run typecheck",
-    "check-all": "pnpm run format:check && pnpm run lint && pnpm run typecheck && pnpm run lint:knip && pnpm run test:coverage && pnpm run lint:publish",
+    "validate": "pnpm run format:check && pnpm run lint && pnpm run typecheck && pnpm run lint:knip && pnpm run test:coverage && pnpm run lint:publish",
     "release": "pnpm run build && changeset publish"
   },
   "devDependencies": {

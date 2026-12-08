@@ -10,7 +10,7 @@ is true of its directory.
 - **Don't commit, push, open a PR or comment on one unless asked.**
 - **A change to `packages/*` carries a changeset, unasked**: a conventional-commit first line with no
   scope, and pre-1.0 a breaking change is `minor`.
-- **Run `pnpm check-all` before handing work over**: format, lint, typecheck, knip, coverage and
+- **Run `pnpm validate` before handing work over**: format, lint, typecheck, knip, coverage and
   `lint:publish`, in that order.
 
 ## What this is
@@ -26,7 +26,7 @@ shares (frame, themes, locales, errors, the query-string boundary) coming from
 
 - **A change to how every card looks is made in the kit**, then checked here by linking the checkout
   (`'@stats-forge/card-kit': link:../card-kit` under `overrides` in `pnpm-workspace.yaml`, never
-  committed) and running `pnpm check-all`.
+  committed) and running `pnpm validate`.
 - **No registry needs a token.** crates.io refuses a request without a `User-Agent` naming the
   client, which `common/http.ts` sends on every request.
 
@@ -41,7 +41,7 @@ pnpm lint:knip            # unused files, exports and dependencies
 pnpm lint:publish         # attw + publint in each package
 pnpm format               # oxfmt --write .
 pnpm cli --help           # build, then run the CLI
-pnpm check-all            # every check, cheapest first
+pnpm validate             # every check, cheapest first
 ```
 
 ## TypeScript
