@@ -9,7 +9,7 @@ is true of its directory.
 
 - **Don't commit, push, open a PR or comment on one unless asked.**
 - **A change to `packages/*` carries a changeset, unasked**: a conventional-commit first line with no
-  scope, and pre-1.0 a breaking change is `minor`.
+  scope, and pre-1.0 a breaking change is `minor`. `pnpm lint:changesets` checks the type.
 - **Run `pnpm validate` before handing work over**: format, lint, typecheck, knip, coverage and
   `lint:publish`, in that order.
 
