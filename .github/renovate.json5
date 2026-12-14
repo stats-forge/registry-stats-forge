@@ -32,7 +32,10 @@
     { matchPackageNames: ['vitest', '@vitest/*'], groupName: 'vitest' },
     { matchPackageNames: ['typescript', '@types/*'], groupName: 'typescript' },
     { matchPackageNames: ['@testing-library/*'], groupName: 'testing-library' },
-    { matchPackageNames: ['@changesets/*'], groupName: 'changesets' },
+    {
+      matchPackageNames: ['@changesets/*', 'changesets-changelog-github-conventional'],
+      groupName: 'changesets',
+    },
     { matchPackageNames: ['oxfmt', '@marcalexiei/oxfmt-config'], groupName: 'oxfmt' },
     {
       matchPackageNames: ['oxlint', 'oxlint-tsgolint', '@marcalexiei/oxlint-config'],
