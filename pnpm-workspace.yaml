@@ -7,7 +7,7 @@ allowBuilds:
 catalog:
   '@vitest/coverage-v8': 5.1.2
   jsdom: 31.0.1
-  oxfmt: 0.81.0
+  oxfmt: 0.82.0
   vitest: 5.1.2
 
 # Deliberately stricter than pnpm's 1440 default (3 days vs 1)
@@ -15,8 +15,7 @@ minimumReleaseAge: 4320
 
 # The cooling-off period buys nothing against our own packages.
 minimumReleaseAgeExclude:
-  - '@marcalexiei/oxfmt-config'
-  - '@marcalexiei/oxlint-config'
+  - '@marcalexiei/*'
   - '@stats-forge/card-kit'
   - changesets-changelog-github-conventional
 
