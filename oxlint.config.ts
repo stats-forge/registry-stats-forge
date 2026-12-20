@@ -54,18 +54,9 @@ export default defineConfig({
     // An empty string is no value: an empty query param, env var or upstream field falls back with `||`.
     'typescript/prefer-nullish-coalescing': ['error', { ignorePrimitives: { string: true } }],
 
-    // A `default` case is what covers the rest — the wakatime range is a plain `string`.
-    'typescript/switch-exhaustiveness-check': [
-      'error',
-      { allowDefaultCaseForExhaustiveSwitch: true, considerDefaultExhaustiveForUnions: true },
-    ],
-
     // ---------------------------------------------------------------------------
     // Off, each for a reason this repository owns
     // ---------------------------------------------------------------------------
-
-    // A module exports next to what it defines, so its shape reads top to bottom.
-    'import/exports-last': 'off',
 
     // `import * as z from 'zod/mini'` is how the library documents itself.
     'import/no-namespace': 'off',
@@ -198,27 +189,6 @@ export default defineConfig({
       // The tests read the rendered cards through jsdom.
       files: ['packages/*/tests/**'],
       ...domConfig,
-    },
-    {
-      // An ambient declaration file states a module's shape; it imports nothing itself.
-      files: ['**/*.d.ts'],
-      rules: {
-        'import/unambiguous': 'off',
-      },
-    },
-    {
-      // Registering the jest-dom matchers is what this import is for.
-      files: ['packages/*/tests/_setup.ts'],
-      rules: {
-        'import/no-unassigned-import': 'off',
-      },
-    },
-    {
-      // Running the built entry point is all the bin shim does.
-      files: ['packages/cli/bin.js'],
-      rules: {
-        'import/no-unassigned-import': 'off',
-      },
     },
   ],
 });
