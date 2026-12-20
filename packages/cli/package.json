@@ -54,7 +54,7 @@
     "@stats-forge/registry-stats-forge-core": "workspace:^"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "vitest": "catalog:default"
   },
   "engines": {
