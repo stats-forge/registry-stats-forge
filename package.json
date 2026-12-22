@@ -28,7 +28,7 @@
     "@marcalexiei/oxlint-config": "1.13.3",
     "@types/node": "26.6.12",
     "@vitest/coverage-v8": "catalog:default",
-    "changesets-changelog-github-conventional": "0.1.0",
+    "changesets-changelog-github-conventional": "0.2.0",
     "knip": "6.55.0",
     "lefthook": "2.3.2",
     "oxfmt": "catalog:default",
