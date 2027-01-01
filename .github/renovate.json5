@@ -18,6 +18,9 @@
   // `main`'s ruleset allows squash alone, so `auto` has nothing to decide.
   automergeStrategy: 'squash',
 
+  // Nothing else moves a vulnerable transitive dependency: a security PR bumps a direct one.
+  lockFileMaintenance: { enabled: true },
+
   packageRules: [
     // Written out rather than `:semanticCommitTypeAll(build)`,
     // which loses to `:semanticPrefixFixDepsChoreOthers` inside `config:recommended`.
@@ -76,6 +79,16 @@
       matchManagers: ['custom.regex'],
       matchDatasources: ['github-runners'],
       semanticCommitType: 'ci',
+    },
+
+    // Last, so no schedule above wins. A refresh has no release date, so an age would hold it
+    // forever; pnpm's own guards what it installs.
+    {
+      matchUpdateTypes: ['lockFileMaintenance'],
+      schedule: ['* * * * 1'],
+      minimumReleaseAge: null,
+      semanticCommitType: 'build',
+      automerge: true,
     },
   ],
 
