@@ -47,7 +47,7 @@ const fetchNpmPackage = async (
   const end = isoDay(2);
   const start = isoDay(2 + WEEKS * 7 - 1);
   const [manifest, range] = await Promise.all([
-    getJson<LatestManifest>(config, 'npm', `${REGISTRY}/${name.replace('/', '%2F')}/latest`),
+    getJson<LatestManifest>(config, 'npm', `${REGISTRY}/${name.replaceAll('/', '%2F')}/latest`),
     getJson<DownloadsRange>(config, 'npm', `${DOWNLOADS}/${start}:${end}/${name}`),
   ]);
   if (manifest.status === 404) {
