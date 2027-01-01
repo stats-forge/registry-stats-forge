@@ -10,7 +10,7 @@ import type { Reply } from './_registry.ts';
 const RANGE = '2026-08-21:2026-11-12';
 
 const manifest = (name: string, body: LatestManifest, status?: number): Reply =>
-  reply(`https://registry.npmjs.org/${name.replace('/', '%2F')}/latest`, body, status);
+  reply(`https://registry.npmjs.org/${name.replaceAll('/', '%2F')}/latest`, body, status);
 
 const downloads = (name: string, body: DownloadsRange): Reply =>
   reply(`https://api.npmjs.org/downloads/range/${RANGE}/${name}`, body);
