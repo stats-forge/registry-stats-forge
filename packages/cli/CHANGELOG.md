@@ -1,5 +1,15 @@
 # @stats-forge/registry-stats-forge-cli
 
+## 0.1.1
+
+### 👷 CI
+
+- Release through npm staged publishing ([#75](https://github.com/stats-forge/registry-stats-forge/pull/75) by [@marcalexiei](https://github.com/marcalexiei))
+
+### 📦 Dependencies
+
+- [`@stats-forge/registry-stats-forge-core@0.1.1`](https://github.com/stats-forge/registry-stats-forge/releases/tag/%40stats-forge%2Fregistry-stats-forge-core%400.1.1)
+
 ## 0.1.0
 
 ### ✨ Features
