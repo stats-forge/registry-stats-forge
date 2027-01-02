@@ -45,7 +45,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Dependencies
-        uses: marcalexiei/github-actions/setup-node-and-pnpm@ca12eedd13dfae68453cddabb907892cc76994a7 # v4.2.2
+        uses: marcalexiei/github-actions/setup-node-and-pnpm@f19f1e45598d20d762f7b3f1d2df341989616897 # v5.2.0
         with:
           node-version: ${{ matrix.node }}
 
@@ -70,7 +70,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Dependencies
-        uses: marcalexiei/github-actions/setup-node-and-pnpm@ca12eedd13dfae68453cddabb907892cc76994a7 # v4.2.2
+        uses: marcalexiei/github-actions/setup-node-and-pnpm@f19f1e45598d20d762f7b3f1d2df341989616897 # v5.2.0
 
       - name: Format
         run: pnpm run format:check
@@ -117,6 +117,6 @@ jobs:
       contents: read # required to read the workflow file
     steps:
       - name: Check needed jobs
-        uses: marcalexiei/github-actions/check-needs@ca12eedd13dfae68453cddabb907892cc76994a7 # v4.2.2
+        uses: marcalexiei/github-actions/check-needs@f19f1e45598d20d762f7b3f1d2df341989616897 # v5.2.0
         with:
           needs: ${{ toJSON(needs) }}
